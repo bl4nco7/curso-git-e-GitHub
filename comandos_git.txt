@@ -1,0 +1,4 @@
+Primeiros comandos
+
+git init .
+
